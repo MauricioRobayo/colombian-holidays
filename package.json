@@ -1,6 +1,6 @@
 {
 	"name": "colombian-holidays",
-	"version": "7.1.2",
+	"version": "7.1.3",
 	"description": "Colombian holidays",
 	"type": "module",
 	"sideEffects": false,
