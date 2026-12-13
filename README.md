@@ -214,6 +214,10 @@ Builds are generated with `tsup` and published as ESM.
 
 The package is written in TypeScript and includes type definitions.
 
+## Related
+
+[Colfirma](https://colfirma.com): look up any Colombian company by name or NIT.
+
 ## License
 
 [![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FMauricioRobayo/colombian-holidays.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FMauricioRobayo/colombian-holidays?ref=badge_large)
